@@ -15,7 +15,7 @@
  */
 void bsp_led_init(void)
 {
-    BSP_LED_ON();
+    bsp_led_on();
 }
 
 /**

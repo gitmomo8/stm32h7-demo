@@ -15,11 +15,6 @@
 #define BSP_LED_PIN                 LED_Pin
 #define BSP_LED_GPIO_PORT           LED_GPIO_Port
 
-/* LED控制宏 */
-#define BSP_LED_ON()                HAL_GPIO_WritePin(BSP_LED_GPIO_PORT, BSP_LED_PIN, GPIO_PIN_RESET)
-#define BSP_LED_OFF()               HAL_GPIO_WritePin(BSP_LED_GPIO_PORT, BSP_LED_PIN, GPIO_PIN_SET)
-#define BSP_LED_TOGGLE()            HAL_GPIO_TogglePin(BSP_LED_GPIO_PORT, BSP_LED_PIN)
-
 /* 函数声明 */
 void bsp_led_init(void);            /* LED初始化 */
 void bsp_led_on(void);              /* LED点亮 */
